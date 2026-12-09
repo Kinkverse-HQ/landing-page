@@ -1,6 +1,6 @@
 # Kinkverse — Privacy Policy
 
-Version 1.2 — October 9th, 2026. This version applies when made available and accepted where acceptance is required; it does not retrospectively reduce rights under an earlier contract.
+Version 1.3 — December 9th, 2026. This version applies when made available and accepted where acceptance is required; it does not retrospectively reduce rights under an earlier contract.
 
 ## 1. Who is responsible
 
@@ -96,9 +96,11 @@ Operational notifications are separate from marketing. We minimize intimate cont
 
 Kinkverse combines patterns from member profiles with research data, including the Big Kink Survey, to suggest relevant tags. The profile source includes existing eligible accounts and does not depend on using the Profile Wizard. This supports suggestions within Kinkverse; it does not authorize advertising reuse or general-purpose AI training.
 
+Survey credit: Aella (Knowing Less), *[Big Kink Survey representative subsample](https://doi.org/10.5281/zenodo.18625249)* (12 February 2026), licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Our survey-derived research uses adult age bands and selected items, recodes response categories and excludes the items flagged as possibly reverse-coded. We derive aggregate statistics and fitted parameters; these adaptations are ours, not an endorsement by the survey author.
+
 We use current approved catalog tags and roles, selected catalog stickers, and Kinks Web ranges that you set or approve. Curiosity recorded through the Wizard remains subject to its disclosed contribution setting and retention. Your questionnaire answers, Limits, limit-check responses, name, email, location, text, measurements, dates and other numeric profile values, photos, uploads and private messages are excluded from the shared learning data. Suggestions never add a tag to your profile or change its audience without your action.
 
-Inside the learning service, a random identifier separates the contribution from the account identifier. Each contribution is limited, and a feature or relationship must be supported by at least five people before it can enter the shared model. For community learning, the recommendation engine receives aggregate relationships, without contributor identifiers or individual contribution records. These safeguards reduce exposure; they are not a guarantee that the underlying data is anonymous. We keep restricted contributor lineage so that exclusions and account deletion can be applied to affected models.
+Inside the learning service, a random identifier separates the contribution from the account identifier. Each contribution is limited, but there is no minimum number of contributors: a feature or relationship supported by a single member can enter the shared model. For community learning, the recommendation engine receives aggregate relationships, without contributor identifiers or individual contribution records. These safeguards reduce exposure; they are not a guarantee that the underlying data is anonymous. We keep restricted contributor lineage so that exclusions and account deletion can be applied to affected models.
 
 A relationship between tags means that people selected them together. It does not prove that you like a tag, that two practices are equivalent, or that you consent to an interaction. Missing tags are not treated as dislikes. Your explicit choices and personal Limits take precedence over suggestions.
 
@@ -149,6 +151,10 @@ You can complain directly to **CNIL**, 3 place de Fontenoy, TSA 80715, 75334 Par
 We use measures appropriate to the sensitivity and risks, including access restrictions, protected transmission, authorization checks, data minimization and operational oversight. No online service can guarantee perfect security. Where legally required after a breach, we notify the supervisory authority and affected people; we do not delay a required warning merely because the full investigation is unfinished.
 
 Material policy changes are brought to your attention. A policy update cannot itself authorize a new incompatible purpose, new sensitive-data use or wider audience. We obtain a new consent where required and preserve evidence of the choices actually made.
+
+## Changes in version 1.3
+
+We correct the earlier statement that shared-model entries require at least five people: there is no such minimum, and an entry supported by one member can be included. We also add the Big Kink Survey attribution and describe our adaptations. This correction does not introduce new processing or provide retroactive consent; the choices and rights described above remain applicable.
 
 ## Changes in version 1.2
 
