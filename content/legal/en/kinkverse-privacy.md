@@ -96,7 +96,7 @@ Operational notifications are separate from marketing. We minimize intimate cont
 
 Kinkverse combines patterns from member profiles with research data, including the Big Kink Survey, to suggest relevant tags. The profile source includes existing eligible accounts and does not depend on using the Profile Wizard. This supports suggestions within Kinkverse; it does not authorize advertising reuse or general-purpose AI training.
 
-Survey credit: Aella (Knowing Less), *[Big Kink Survey representative subsample](https://doi.org/10.5281/zenodo.18625249)* (12 February 2026), licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Our survey-derived research uses adult age bands and selected items, recodes response categories and excludes the items flagged as possibly reverse-coded. We derive aggregate statistics and fitted parameters; these adaptations are ours, not an endorsement by the survey author.
+Survey credit: Aella (Knowing Less), *[Big Kink Survey representative subsample](https://doi.org/10.5281/zenodo.18625249)* (12 February 2026), licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Our survey-derived research uses adult age bands and selected items, and excludes the items flagged as possibly reverse-coded. We derive aggregate statistics and fitted parameters; these adaptations are ours, not an endorsement by the survey author.
 
 We use current approved catalog tags and roles, selected catalog stickers, and Kinks Web ranges that you set or approve. Curiosity recorded through the Wizard remains subject to its disclosed contribution setting and retention. Your questionnaire answers, Limits, limit-check responses, name, email, location, text, measurements, dates and other numeric profile values, photos, uploads and private messages are excluded from the shared learning data. Suggestions never add a tag to your profile or change its audience without your action.
 
@@ -154,7 +154,7 @@ Material policy changes are brought to your attention. A policy update cannot it
 
 ## Changes in version 1.3
 
-We correct the earlier statement that shared-model entries require at least five people: there is no such minimum, and an entry supported by one member can be included. We also add the Big Kink Survey attribution and describe our adaptations. This correction does not introduce new processing or provide retroactive consent; the choices and rights described above remain applicable.
+We correct the earlier statement that shared-model entries require at least five people: there is no such minimum, and an entry supported by one member can be included. We also add the Big Kink Survey attribution and describe our adaptations. This text update does not itself authorize new processing or provide retroactive consent; the choices and rights described above remain applicable.
 
 ## Changes in version 1.2
 

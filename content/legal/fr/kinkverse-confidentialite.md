@@ -96,7 +96,7 @@ Les notifications opérationnelles sont distinctes du marketing. Nous limitons l
 
 Kinkverse combine les associations observées dans les profils des membres avec des données de recherche, notamment le Big Kink Survey, pour suggérer des tags pertinents. La source des profils comprend les comptes existants éligibles, sans exiger l’utilisation de l’assistant de profil. Elle sert aux suggestions dans Kinkverse ; elle n’autorise ni une réutilisation publicitaire ni l’entraînement d’une IA généraliste.
 
-Crédit de l’enquête : Aella (Knowing Less), *[Big Kink Survey representative subsample](https://doi.org/10.5281/zenodo.18625249)* (12 février 2026), sous licence [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Nos recherches dérivées de l’enquête retiennent les tranches d’âge adultes et des questions sélectionnées, recodent les catégories de réponses et excluent les questions signalées comme potentiellement codées à l’envers. Nous en dérivons des statistiques agrégées et des paramètres ajustés ; ces adaptations sont les nôtres et ne constituent pas une approbation par l’auteure de l’enquête.
+Crédit de l’enquête : Aella (Knowing Less), *[Big Kink Survey representative subsample](https://doi.org/10.5281/zenodo.18625249)* (12 février 2026), sous licence [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Nos recherches dérivées de l’enquête retiennent les tranches d’âge adultes et des questions sélectionnées et excluent les questions signalées comme potentiellement codées à l’envers. Nous en dérivons des statistiques agrégées et des paramètres ajustés ; ces adaptations sont les nôtres et ne constituent pas une approbation par l’auteure de l’enquête.
 
 Nous utilisons les tags et rôles actuels du catalogue approuvés, les stickers du catalogue sélectionnés et les plages de la toile des kinks que vous définissez ou approuvez. La curiosité enregistrée dans l’assistant reste soumise au choix de contribution annoncé et à sa durée de conservation. Vos réponses au questionnaire, vos Limites, vos réponses aux vérifications de limites, nom, email, localisation, textes, mensurations, dates et autres valeurs numériques du profil, photos, fichiers et messages privés sont exclus des données d’apprentissage partagées. Une suggestion n’ajoute aucun tag à votre profil et ne modifie pas son audience sans votre action.
 
@@ -154,7 +154,7 @@ Une évolution importante de cette politique est annoncée avant application. Un
 
 ## Changements de la version 1.3
 
-Nous corrigeons l’ancienne indication exigeant au moins cinq personnes pour les éléments du modèle partagé : aucun tel minimum ne s’applique, et un élément présent chez un seul membre peut être inclus. Nous ajoutons aussi le crédit du Big Kink Survey et décrivons nos adaptations. Cette correction n’introduit aucun nouveau traitement et ne vaut pas consentement rétroactif ; les choix et droits décrits ci-dessus restent applicables.
+Nous corrigeons l’ancienne indication exigeant au moins cinq personnes pour les éléments du modèle partagé : aucun tel minimum ne s’applique, et un élément présent chez un seul membre peut être inclus. Nous ajoutons aussi le crédit du Big Kink Survey et décrivons nos adaptations. Cette mise à jour du texte n’autorise pas à elle seule de nouveaux traitements et ne vaut pas consentement rétroactif ; les choix et droits décrits ci-dessus restent applicables.
 
 ## Changements de la version 1.2
 
