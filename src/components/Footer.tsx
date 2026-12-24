@@ -2,6 +2,7 @@ import {
   APP_URL,
   BLUESKY_URL,
   COMMUNITY_URL,
+  CONTACT_EMAIL,
   INSTAGRAM_URL,
   LEGAL_URL,
   LOCKTOBER_RULES_URL,
@@ -27,6 +28,15 @@ export function Footer() {
         <div>
           <p className="font-display text-lg text-kv-lavender">Kinkverse</p>
           <p className="mt-1 text-sm text-kv-muted">Link your kinks.</p>
+          <p className="mt-3 text-sm text-kv-muted">
+            by Unstatic Labs ·{" "}
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="focus-ring inline-block py-1 underline underline-offset-2 hover:text-kv-lavender"
+            >
+              {CONTACT_EMAIL}
+            </a>
+          </p>
         </div>
         <nav aria-label="Footer">
           <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">

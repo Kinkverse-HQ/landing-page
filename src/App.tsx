@@ -56,7 +56,7 @@ export default function App() {
                 </Button>
               </div>
               <p className="font-mono mt-4 text-xs text-kv-muted">
-                in beta · opens app.kinkverse.org
+                basic access is free · 18+ · in beta · opens app.kinkverse.org
               </p>
             </div>
             <div className="flex justify-center lg:justify-end">
