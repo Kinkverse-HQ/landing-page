@@ -13,12 +13,13 @@ export function HeroProfile() {
     >
       <figure className="panel overflow-hidden">
         <img
-          src="/hero-profile.jpg"
+          src="/hero-profile.webp"
           alt="the Kinkverse profile of @subboyforhung: photo, stickers, social links and tags"
           width={749}
           height={760}
           className="block h-auto w-full"
           loading="eager"
+          fetchPriority="high"
         />
         <figcaption className="font-mono border-t-[1.5px] border-kv-border px-4 py-2 text-xs text-kv-muted">
           @{PROFILE_HANDLE}
