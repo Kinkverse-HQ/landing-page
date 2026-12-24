@@ -33,7 +33,7 @@ npm run preview   # optional — preview production build
 |------|--------|
 | CTA / app URL | `src/constants.ts` → `APP_URL` |
 | Page copy | `src/App.tsx` (and section components) |
-| Locktober section (folded rules, lock-in date) | `src/components/Locktober.tsx`, `src/constants.ts` → `LOCK_IN_BY` |
+| Kinkverse+ early-bird offer | `src/components/EarlyBird.tsx`, `src/constants.ts` → `EARLY_BIRD` |
 | Community links (community.kinkverse.org, Bluesky) | `src/constants.ts` → `COMMUNITY_LINKS`, `BLUESKY_URL` |
 | Legal documents (Markdown, FR/EN) | `content/legal/{fr,en}/*.md`, rendered to static HTML by `scripts/build-legal.mjs` (runs in `npm run build`; `npm run legal` re-renders into an existing `dist/`); styles in `scripts/legal.css` |
 | Legal / contact links | `src/constants.ts` (`PRIVACY_URL`, `TERMS_URL`, `CONTACT_EMAIL`) |

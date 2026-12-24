@@ -78,24 +78,6 @@ body {
   border: 1.5px solid var(--color-kv-border);
 }
 
-/* Folded sections: native <details>, so they open without JavaScript. */
-.fold > summary {
-  list-style: none;
-  cursor: pointer;
-}
-
-.fold > summary::-webkit-details-marker {
-  display: none;
-}
-
-.fold > summary .fold-mark::before {
-  content: "+";
-}
-
-.fold[open] > summary .fold-mark::before {
-  content: "−";
-}
-
 .focus-ring:focus-visible {
   outline: 2px solid var(--color-kv-purple-bright);
   outline-offset: 3px;
