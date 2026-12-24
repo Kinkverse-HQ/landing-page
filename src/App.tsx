@@ -3,8 +3,7 @@ import { Button } from "./components/Button";
 import { Community } from "./components/Community";
 import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
-import { Locktober } from "./components/Locktober";
-import { LocktoberBanner } from "./components/LocktoberBanner";
+import { EarlyBird } from "./components/EarlyBird";
 import { HeroProfile } from "./components/HeroProfile";
 import { Section } from "./components/Section";
 
@@ -27,10 +26,7 @@ const POINTS = [
 export default function App() {
   return (
     <>
-      {/* One sticky container so the banner and header cannot overlap, and the
-          header needs no hardcoded offset when the banner wraps on mobile. */}
       <div className="sticky top-0 z-50">
-        <LocktoberBanner />
         <Header />
       </div>
 
@@ -51,9 +47,6 @@ export default function App() {
               </p>
               <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <Button href={APP_URL}>create your page</Button>
-                <Button href="#locktober" variant="secondary" external={false}>
-                  🔒 join Locktober
-                </Button>
               </div>
               <p className="font-mono mt-4 text-xs text-kv-muted">
                 in beta · opens app.kinkverse.org
@@ -84,7 +77,7 @@ export default function App() {
           </ul>
         </Section>
 
-        <Locktober />
+        <EarlyBird />
 
         <Community />
       </main>
