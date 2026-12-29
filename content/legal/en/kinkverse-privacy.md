@@ -123,7 +123,7 @@ Profile changes are reflected in subsequent rebuilds. Requests to stop covered l
 | Game evidence media | No longer than 30 days after its review and any timely appeal are resolved; a specific safety/legal hold may preserve only necessary evidence. |
 | Detailed game, review and mission events | Up to 90 days after the season ends; thereafter only necessary badge, balance, dispute or aggregate records. |
 | Badge record | While retained in your account or required to verify a badge you choose to maintain; raw proof is not retained for the badge’s entire life. |
-| Audience measurement | About 25 months. If it is linked to an account, until the account is deleted if that is sooner. |
+| Audience measurement | 26 months at most. If it is linked to an account, until the account is deleted if that is sooner. |
 | Session recordings | 90 days at PostHog, 30 days at Sentry. |
 | Redacted diagnostic events | 30 days. |
 | Ordinary security and access audit logs | Six months, unless a specific applicable law or a documented incident requires a different period. |
@@ -160,7 +160,7 @@ Material policy changes are brought to your attention. A policy update cannot it
 
 ## Changes in version 1.3
 
-We correct the earlier statement that sessions are not recorded. Part of the visits is recorded, and audience measurement starts when you open the app, without asking you first. Section 8 now describes both. They rely on our legitimate interests, no longer on your consent. Audience measurement is kept about 25 months; the earlier text said 90 days.
+We correct the earlier statement that sessions are not recorded. Part of the visits is recorded, and audience measurement starts when you open the app, without asking you first. Section 8 now describes both. They rely on our legitimate interests, no longer on your consent. Audience measurement is kept 26 months at most; the earlier text said 90 days.
 
 We correct the earlier statement that shared-model entries require at least five people: there is no such minimum, and an entry supported by one member can be included. We also add the Big Kink Survey attribution and describe our adaptations. This text update does not itself authorize new processing or provide retroactive consent; the choices and rights described above remain applicable.
 
