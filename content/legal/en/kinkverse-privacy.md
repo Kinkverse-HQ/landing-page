@@ -87,9 +87,9 @@ For transfers requiring a safeguard, we use the applicable lawful mechanism, suc
 
 Necessary storage supports authentication, security, shopping or service functions you request and remembering your choices. Audience measurement and session recordings start when you open the app or our website, and there is no setting to turn them off today. PostHog keeps an identifier in your browser for them. We do not require advertising consent to use the service.
 
-**Audience measurement.** PostHog counts visits and actions for us: the page, the action, the type of device and browser, and an approximate place taken from your connection. We do not keep the IP address. When you are signed in, these events are linked to your account identifier. They contain no private note, bio, Wizard answer, name or email. Two kinds of event say more: when you suggest a tag, the event says which tag, and when you open a link on a profile, it says which link.
+**Audience measurement.** PostHog counts visits and actions for us: the page, the action, the type of device and browser, and an approximate place taken from your connection. PostHog does not keep your IP address. When you are signed in, these events are linked to your account identifier. They are designed to contain no private note, bio, Wizard answer or email. Some events say more: which tag you suggest, or choose from another category; which link you open on a profile; the address you pay for when you rent a domain; and the site you came from, which can be a member's own domain. The Locktober bot in Telegram also sends its events to PostHog.
 
-**Session recordings.** PostHog and Sentry record part of the visits, so that we can find the cause of an error and improve the app. A recording replays the pages you opened, your taps and your scrolling. The words are hidden: those on the page, those you type, the descriptions made for screen readers, and the names of members in the addresses of pages and links. Most pictures remain, so a recording can still show whose profile you opened. When you are signed in, it is linked to your account identifier. PostHog records about six in ten of the visits that last at least five seconds. Sentry records a few dozen visits a month, including screens of our own administration, and hides the pictures too. Only the few people who run the service can watch a recording.
+**Session recordings.** PostHog and Sentry record part of the visits, so that we can find the cause of an error and improve the app. A recording replays the pages you opened, your taps and your scrolling. The words are hidden: those on the page, those you type, the descriptions made for screen readers, and the names of members in the addresses of pages and links. Most pictures remain, so a recording can still show whose profile you opened. When you are signed in, it is linked to your account identifier. PostHog records about six in ten of the visits that last at least five seconds. Sentry records a smaller part of the visits, mainly to understand errors, including screens of our own administration, and hides the pictures too. Only the few people who run the service can watch a recording. To object to the measurement or the recordings, write to hello@kinkverse.org.
 
 Both providers store this data in the European Union. Error reports are designed to leave out your words, your name and your email. They keep the address of the page where the error happened, which can hold a member's name.
 
@@ -123,7 +123,7 @@ Profile changes are reflected in subsequent rebuilds. Requests to stop covered l
 | Game evidence media | No longer than 30 days after its review and any timely appeal are resolved; a specific safety/legal hold may preserve only necessary evidence. |
 | Detailed game, review and mission events | Up to 90 days after the season ends; thereafter only necessary badge, balance, dispute or aggregate records. |
 | Badge record | While retained in your account or required to verify a badge you choose to maintain; raw proof is not retained for the badge’s entire life. |
-| Audience measurement linked to an account | About 25 months, or until the account is deleted if that is sooner. |
+| Audience measurement | About 25 months. If it is linked to an account, until the account is deleted if that is sooner. |
 | Session recordings | 90 days at PostHog, 30 days at Sentry. |
 | Redacted diagnostic events | 30 days. |
 | Ordinary security and access audit logs | Six months, unless a specific applicable law or a documented incident requires a different period. |
@@ -160,7 +160,7 @@ Material policy changes are brought to your attention. A policy update cannot it
 
 ## Changes in version 1.3
 
-We correct the earlier statement that sessions are not recorded. Part of the visits is recorded, and audience measurement starts when you open the app, without asking you first. Section 8 now describes both.
+We correct the earlier statement that sessions are not recorded. Part of the visits is recorded, and audience measurement starts when you open the app, without asking you first. Section 8 now describes both. They rely on our legitimate interests, no longer on your consent. Audience measurement is kept about 25 months; the earlier text said 90 days.
 
 We correct the earlier statement that shared-model entries require at least five people: there is no such minimum, and an entry supported by one member can be included. We also add the Big Kink Survey attribution and describe our adaptations. This text update does not itself authorize new processing or provide retroactive consent; the choices and rights described above remain applicable.
 
