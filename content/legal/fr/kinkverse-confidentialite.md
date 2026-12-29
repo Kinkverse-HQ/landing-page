@@ -123,7 +123,7 @@ Les modifications du profil sont prises en compte lors des reconstructions suiva
 | Preuves de défi | Au maximum 30 jours après la fin de la revue ou du recours nécessaire, sauf conservation de litige dûment justifiée. |
 | Détail de progression et de revue | 90 jours après la fin de saison ; ensuite seulement les éléments minimaux nécessaires aux badges, récompenses ou litiges. |
 | Badges et accomplissements | Tant qu’ils sont conservés dans le compte, sans conservation permanente des médias de preuve. |
-| Mesure d’audience | Environ 25 mois. Si elle est liée à un compte, jusqu’à la suppression du compte si elle intervient avant. |
+| Mesure d’audience | 26 mois au plus. Si elle est liée à un compte, jusqu’à la suppression du compte si elle intervient avant. |
 | Enregistrements de visite | 90 jours chez PostHog, 30 jours chez Sentry. |
 | Diagnostics expurgés | 30 jours. |
 | Journaux ordinaires de sécurité et d’accès | Six mois, sauf obligation spécifique ou incident justifiant une autre durée. |
@@ -160,7 +160,7 @@ Une évolution importante de cette politique est annoncée avant application. Un
 
 ## Changements de la version 1.3
 
-Nous corrigeons l’ancienne indication selon laquelle les sessions ne sont pas enregistrées. Une partie des visites est enregistrée, et la mesure d’audience commence à l’ouverture de l’application, sans vous le demander d’abord. La section 8 décrit désormais les deux. Les deux reposent sur nos intérêts légitimes, et non plus sur votre consentement. La mesure d’audience est conservée environ 25 mois ; l’ancien texte indiquait 90 jours.
+Nous corrigeons l’ancienne indication selon laquelle les sessions ne sont pas enregistrées. Une partie des visites est enregistrée, et la mesure d’audience commence à l’ouverture de l’application, sans vous le demander d’abord. La section 8 décrit désormais les deux. Les deux reposent sur nos intérêts légitimes, et non plus sur votre consentement. La mesure d’audience est conservée 26 mois au plus ; l’ancien texte indiquait 90 jours.
 
 Nous corrigeons l’ancienne indication exigeant au moins cinq personnes pour les éléments du modèle partagé : aucun tel minimum ne s’applique, et un élément présent chez un seul membre peut être inclus. Nous ajoutons aussi le crédit du Big Kink Survey et décrivons nos adaptations. Cette mise à jour du texte n’autorise pas à elle seule de nouveaux traitements et ne vaut pas consentement rétroactif ; les choix et droits décrits ci-dessus restent applicables.
 
