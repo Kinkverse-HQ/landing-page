@@ -2,23 +2,19 @@
 
 Scope approved by Valentin on 9 December 2026: [Odoo 3068, message 151359](https://odoo.unstaticlabs.com/odoo/project.task/3068).
 
-Only the EN/FR privacy text changes. No change to eligibility, learning, retention, consent collection or the Wizard is included. PR 17 was already merged when checked; this correction starts from current main.
+Only the EN/FR privacy text changes. No change to eligibility, learning, consent collection or the Wizard is included.
 
-## Notice copy (prepared, not sent)
+## Audience measurement and session recordings
 
-### English
+Added on 28 December 2026. The text used to say that sessions are not recorded and that analytics wait for an opt-in. Neither was true: PostHog and Sentry record part of the visits, and the measurement starts with the page. The owner chose to describe what happens and to keep the recordings.
 
-We are correcting our privacy policy’s description of recommendation learning. It previously said that a shared-model entry needed at least five contributors. There is no such minimum: an entry supported by one member can be included. Version 1.3 also credits Aella’s Big Kink Survey and describes our adaptations. This text update does not itself authorize new processing or provide retroactive consent. Your existing choices and rights remain applicable. Read the updated policy at https://kinkverse.org/legal/en/kinkverse-privacy/ . Questions or withdrawal requests: hello@kinkverse.org.
+## Member notice
 
-### Français
+None for this version. The product owner decided it on 29 December 2026.
 
-Nous corrigeons la description de l’apprentissage des recommandations dans notre politique de confidentialité. Elle indiquait qu’un élément du modèle partagé devait concerner au moins cinq personnes. Aucun tel minimum ne s’applique : un élément présent chez un seul membre peut être inclus. La version 1.3 crédite également le Big Kink Survey d’Aella et décrit nos adaptations. Cette mise à jour du texte n’autorise pas à elle seule de nouveaux traitements et ne vaut pas consentement rétroactif. Vos choix et droits existants restent applicables. Politique mise à jour : https://kinkverse.org/legal/fr/kinkverse-confidentialite/ . Questions ou demandes de retrait : hello@kinkverse.org.
+## Still open
 
-## Before publishing
-
-The existing FR policy promises advance notice of a material change; the EN policy requires bringing it to members’ attention. A changelog in the file is not proof of member notification. The product owner must choose and deliver the member notice before the changed policy takes effect; record its audience, channel and delivery evidence in Odoo 3068. Set the version date to the actual publication date if it is later than 9 December. Merge to main deploys GitHub Pages; no merge or deployment has been performed by Elio.
-
-The Article 6/9 basis, recorded eligibility/consent coverage, DPIA and lineage/model retention remain separate open work in Odoo 3068 / Kinkverse issue 804. This copy correction does not resolve them.
+The Article 6/9 basis, recorded eligibility/consent coverage, DPIA and lineage/model retention remain separate open work in Odoo 3068 / Kinkverse issue 804. This text does not resolve them.
 
 ## Sources read on 9 December
 
