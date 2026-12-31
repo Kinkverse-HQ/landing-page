@@ -118,3 +118,12 @@ body {
   font: 400 10px/1.25 var(--font-mono);
   white-space: nowrap;
 }
+
+@media (min-width: 64rem) {
+  .stats-preview-tag {
+    gap: 5px;
+    min-height: 46px;
+    padding-inline: 12px;
+    font-size: 14px;
+  }
+}

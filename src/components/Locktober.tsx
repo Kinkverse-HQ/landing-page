@@ -65,17 +65,22 @@ export function Locktober() {
 
           </div>
           <div className="space-y-6">
-            <figure className="space-y-2.5">
-              <h3 className="flex items-center gap-2 font-mono text-[10px] leading-none tracking-[0.04em] text-[#c48dd9]">
-                <span aria-hidden="true" className="h-px w-4 bg-[#f2d3fa]" />stats
+            <div className="space-y-2.5 lg:space-y-3">
+              <h3 className="flex items-center gap-2 font-mono text-[10px] leading-none tracking-[0.04em] text-[#c48dd9] lg:gap-3 lg:text-[15px]">
+                <span aria-hidden="true" className="h-px w-4 bg-[#f2d3fa] lg:w-6" />stats
               </h3>
-              <div className="flex flex-wrap gap-2">
-                <span className="verified-streak-example kv-caps"><span className="font-sans" aria-hidden="true">📏</span> 178 cm</span>
-                <span className="verified-streak-example kv-caps"><span className="font-sans" aria-hidden="true">⚖️</span> 76 kg</span>
-                <span className="verified-streak-example kv-caps"><span className="font-sans" aria-hidden="true">🔒</span> 12 days ✓</span>
+              <div className="flex flex-wrap items-start gap-2 lg:gap-2.5">
+                <span className="verified-streak-example stats-preview-tag kv-caps opacity-80"><span className="font-sans" aria-hidden="true">📏</span> 178 cm</span>
+                <span className="verified-streak-example stats-preview-tag kv-caps opacity-80"><span className="font-sans" aria-hidden="true">⚖️</span> 76 kg</span>
+                <figure className="w-min space-y-1.5 lg:space-y-2">
+                  <span className="verified-streak-example stats-preview-tag kv-caps" aria-describedby="streak-preview-caption"><span className="font-sans" aria-hidden="true">🔒</span> 12 days ✓</span>
+                  <figcaption id="streak-preview-caption" className="text-xs leading-snug text-kv-lavender/85 lg:text-[13px]">your streak, verified on your Kinkverse profile</figcaption>
+                </figure>
               </div>
-              <figcaption className="text-sm text-kv-lavender/85">verified on your profile</figcaption>
-            </figure>
+            </div>
+            {total === null && (
+              <img src="/sticker-cage.png" alt="" width={150} height={178} loading="lazy" className="ml-auto h-auto w-20 sm:w-24 lg:w-40" />
+            )}
             {total !== null && (
               <div className={total === undefined ? "invisible" : undefined}>
                 <img src="/sticker-cage.png" alt="" width={150} height={178} loading="lazy" className="ml-auto mb-2 h-auto w-20 sm:w-24" />
