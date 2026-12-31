@@ -1,4 +1,5 @@
-import { APP_URL } from "./constants";
+import { useEffect, useState } from "react";
+import { APP_URL, NEW_YEAR_CAMPAIGN_END } from "./constants";
 import { Button } from "./components/Button";
 import { Community } from "./components/Community";
 import { Footer } from "./components/Footer";
@@ -25,12 +26,32 @@ const POINTS = [
 ] as const;
 
 export default function App() {
+  const [seasonOpen, setSeasonOpen] = useState(() => Date.now() < NEW_YEAR_CAMPAIGN_END);
+
+  // The browser looks for the hash before React renders the section, so a shared link needs this.
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id) document.getElementById(id)?.scrollIntoView({ behavior: "instant" });
+  }, []);
+
+  useEffect(() => {
+    if (!seasonOpen) return;
+    let timer: number;
+    function scheduleExpiry() {
+      const remaining = NEW_YEAR_CAMPAIGN_END - Date.now();
+      if (remaining <= 0) setSeasonOpen(false);
+      else timer = window.setTimeout(scheduleExpiry, Math.min(remaining, 2_147_483_647));
+    }
+    scheduleExpiry();
+    return () => window.clearTimeout(timer);
+  }, [seasonOpen]);
+
   return (
     <>
       {/* One sticky container so the banner and header cannot overlap, and the
           header needs no hardcoded offset when the banner wraps on mobile. */}
       <div className="sticky top-0 z-50">
-        <LocktoberBanner />
+        {seasonOpen && <LocktoberBanner />}
         <Header />
       </div>
 
@@ -52,7 +73,7 @@ export default function App() {
               <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <Button href={APP_URL}>create your page</Button>
                 <Button href="#locktober" variant="secondary" external={false}>
-                  🔒 join Locktober
+                  🔒 play cagechecks
                 </Button>
               </div>
               <p className="font-mono mt-4 text-xs text-kv-muted">

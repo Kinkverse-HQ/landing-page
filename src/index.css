@@ -8,12 +8,14 @@
   --color-kv-bg-deep: #150a1e;
   --color-kv-panel: #190f28;
   --color-kv-red: #f12424;
+  --color-kv-season-red: #c81e32;
   --color-kv-purple: #9b00ff;
   --color-kv-purple-dim: #7a00cc;
   --color-kv-purple-bright: #dd9df2;
   --color-kv-lavender: #f5f2f7;
   --color-kv-muted: #998aa7;
   --color-kv-border: #4a2a63;
+  --color-kv-lock: #b45cff;
 
   --font-display: "Permanent Marker", cursive;
   --font-head: "Barlow Condensed", "Arial Narrow", sans-serif;
@@ -99,4 +101,20 @@ body {
 .focus-ring:focus-visible {
   outline: 2px solid var(--color-kv-purple-bright);
   outline-offset: 3px;
+}
+
+/* Matches the active ProfileTag used for a verified streak on Kinkverse profiles. */
+.verified-streak-example {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 34px;
+  padding-inline: 16px;
+  border: 2px solid #f2d3fa;
+  border-image: url('/profile-tag-stroke.svg') 4 / 2px stretch;
+  background: #8a00c1 padding-box;
+  color: #f5f2f7;
+  font: 400 10px/1.25 var(--font-mono);
+  white-space: nowrap;
 }
