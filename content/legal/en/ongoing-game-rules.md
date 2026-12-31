@@ -1,6 +1,6 @@
 # Ongoing Game Rules
 
-Version 1.0 — December 31st, 2026. This version applies when made available and accepted where acceptance is required.
+Version 1.1 — December 31st, 2026. This version applies when made available and accepted where acceptance is required.
 
 ## Joining
 
@@ -18,9 +18,13 @@ After you send your check, you review three assigned checks. Two matching votes 
 
 Your streak starts on the day of your first accepted check. It counts calendar days, including the first day. You can choose to show it on your Kinkverse profile. The leaderboard names only players who choose to appear there.
 
-A check counts as missed if you send it late, do not send it, or it is rejected. A check awaiting review counts once it has a verdict. An alert that fails to reach you does not count. A single miss costs nothing. Two misses in a row use one Freeze automatically. If you have no Freeze, your streak ends.
+A check counts as missed if you send it late, do not send it, or it is rejected. A check awaiting review counts once it has a verdict. If a technical issue prevents the alert from reaching you, or delivery cannot be confirmed, the slot is excused. If you block the bot, the slot counts as missed even if you receive no alert.
 
-You get one Freeze with your first accepted check. You can hold up to three. With Kinkverse+, you get one after seven days without using one. A Freeze costs 600 Stars to buy with Kinkverse+.
+One accepted check a day extends your streak. A single missed check that day costs you neither a Freeze nor your streak. If you miss both checks on the same day, one Freeze is used automatically. If you have no Freeze, your streak ends.
+
+A check counts on the date its slot starts in your time zone. A slot from 11 p.m. to 3 a.m. counts on the day it starts, even if the alert, photos or verdict arrive after midnight.
+
+You get one Freeze with your first accepted check. No Freeze is used before that first accepted check. You can hold up to three. With Kinkverse+, you get one after seven days without using one. A Freeze costs 600 Stars to buy with Kinkverse+.
 
 When Repair is offered, you have three days after your streak ends to restore its start date. Repair costs 900 Stars and requires Kinkverse+. Answer the next check to continue the restored streak. You can also start again for free.
 
