@@ -98,6 +98,8 @@ Nous pouvons accorder un accès gratuit à durée déterminée. Son échéance e
 
 Un abonnement acheté pour quelqu’un reste un achat : l’acheteur conserve ses droits légaux. Les conditions d’un cadeau payé doivent être précisées avant vente ; un accès promotionnel offert par nous n’est pas présenté comme une vente. Les cadeaux de Stars suivent les conditions économiques distinctes.
 
+Si vous souscrivez par carte pendant une période Locktober offerte, la date du premier débit est affichée avant confirmation. L’abonnement payant commence à la fin de la période offerte. Vous pouvez annuler avant le premier débit prévu selon les modalités de l’article 6. L’abonnement annulé n’est pas débité et la période offerte va jusqu’à l’échéance annoncée. Cette annulation est distincte du délai de rétractation de l’article 8, qui court depuis la conclusion du contrat d’abonnement.
+
 ## 12. Réclamations, médiation et responsabilité
 
 Adressez votre réclamation aux coordonnées de l’article 1 avec sa référence et le résultat demandé. Nous finalisons notre adhésion à un médiateur de la consommation ; ses coordonnées seront indiquées ici dès qu’elle sera effective. En attendant, adressez-vous à nous aux coordonnées de l’article 1. La médiation est facultative et ne prive pas du droit de saisir un tribunal. L’ancienne plateforme européenne de règlement en ligne des litiges n’est pas un canal de réclamation.
