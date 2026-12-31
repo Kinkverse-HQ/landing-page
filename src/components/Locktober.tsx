@@ -10,6 +10,14 @@ const FACTS = [
   ["2", "misses in a row break your streak"],
 ] as const;
 
+function Padlock() {
+  return (
+    <svg viewBox="0 0 16 18" fill="currentColor" className="block h-auto w-full">
+      <path d="M3 7V5a5 5 0 0 1 10 0v2h1.5v11h-13V7zm2.3 0h5.4V5a2.7 2.7 0 0 0-5.4 0z" />
+    </svg>
+  );
+}
+
 function trackStart() {
   if (import.meta.env.VITE_PUBLIC_POSTHOG_KEY) {
     posthog.capture("locktober_cta_click", { source: "kinkverse_landing_section" });
@@ -38,7 +46,7 @@ export function Locktober() {
       className="scroll-mt-44 border-y-[1.5px] border-kv-border bg-kv-bg-deep px-4 py-14 sm:px-6 sm:py-20 lg:px-8"
     >
       <div className="mx-auto max-w-6xl">
-        <div className={`grid items-end gap-8 lg:gap-14 ${total === null ? "lg:grid-cols-[1fr_auto]" : "lg:grid-cols-[1fr_minmax(0,22rem)]"}`}>
+        <div className="grid items-end gap-8 lg:grid-cols-[1fr_minmax(0,25rem)] lg:gap-14">
           <div className="self-start">
             <h2 id="locktober-heading" className="font-head kv-caps mb-5 text-5xl leading-[0.95] text-kv-lavender sm:text-7xl">
               stay locked<br />together<br />in 2027.
@@ -55,12 +63,12 @@ export function Locktober() {
             <img src="/sticker-cage.png" alt="" width={150} height={178} loading="lazy" className="ml-auto mb-2 h-auto w-20 sm:w-24" />
             {total !== null && (
               <div className="panel p-4" data-testid="public-streak-count">
-                <p className="flex items-baseline gap-3 text-kv-lavender">
-                  <strong className="font-head text-5xl leading-none">{total}</strong>
+                <p className="flex items-center gap-3 text-kv-lavender">
+                  <strong className="font-head text-[58px] leading-none">{total}</strong>
                   <span className="leading-tight">locked<br />together</span>
                 </p>
-                <div aria-hidden="true" className="mt-3 grid grid-cols-[repeat(auto-fill,minmax(14px,1fr))] gap-y-1.5">
-                  {Array.from({ length: total }, (_, index) => <span className="streak-lock" key={index} />)}
+                <div aria-hidden="true" className="mt-3.5 grid grid-cols-[repeat(auto-fill,minmax(15px,1fr))] gap-x-1 gap-y-[5px] text-kv-lock">
+                  {Array.from({ length: total }, (_, index) => <Padlock key={index} />)}
                 </div>
               </div>
             )}

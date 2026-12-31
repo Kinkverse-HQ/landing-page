@@ -15,6 +15,7 @@
   --color-kv-lavender: #f5f2f7;
   --color-kv-muted: #998aa7;
   --color-kv-border: #4a2a63;
+  --color-kv-lock: #b45cff;
 
   --font-display: "Permanent Marker", cursive;
   --font-head: "Barlow Condensed", "Arial Narrow", sans-serif;
@@ -100,24 +101,6 @@ body {
 .focus-ring:focus-visible {
   outline: 2px solid var(--color-kv-purple-bright);
   outline-offset: 3px;
-}
-
-.streak-lock {
-  position: relative;
-  width: 10px;
-  height: 8px;
-  margin-top: 5px;
-  border-radius: 2px;
-  background: currentColor;
-  color: #b45cff;
-}
-
-.streak-lock::before {
-  position: absolute;
-  inset: -5px 2px 6px;
-  border: 1.5px solid currentColor;
-  border-radius: 4px 4px 0 0;
-  content: "";
 }
 
 /* Matches the active ProfileTag used for a verified streak on Kinkverse profiles. */
