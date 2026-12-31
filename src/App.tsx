@@ -31,7 +31,7 @@ export default function App() {
   // The browser looks for the hash before React renders the section, so a shared link needs this.
   useEffect(() => {
     const id = window.location.hash.slice(1);
-    if (id) document.getElementById(id)?.scrollIntoView();
+    if (id) document.getElementById(id)?.scrollIntoView({ behavior: "instant" });
   }, []);
 
   useEffect(() => {
