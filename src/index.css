@@ -124,12 +124,14 @@ body {
 .verified-streak-example {
   display: inline-flex;
   align-items: center;
-  min-height: 24px;
-  padding: 2px 6px;
+  justify-content: center;
+  gap: 4px;
+  min-height: 34px;
+  padding-inline: 16px;
   border: 2px solid #f2d3fa;
-  border-image: url('/profile-tag-stroke.svg') 4 stretch;
-  background: #8a00c1;
+  border-image: url('/profile-tag-stroke.svg') 4 / 2px stretch;
+  background: #8a00c1 padding-box;
   color: #f5f2f7;
-  font: 400 12px/1.2 var(--font-mono);
+  font: 400 10px/1.25 var(--font-mono);
   white-space: nowrap;
 }

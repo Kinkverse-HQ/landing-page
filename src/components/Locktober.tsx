@@ -75,7 +75,10 @@ export function Locktober() {
             </li>
           ))}
           <li className="flex flex-col items-start justify-center gap-2 bg-kv-bg-deep px-4 py-4">
-            <span className="verified-streak-example">🔒 12 days ✓</span>
+            <span className="verified-streak-example">
+              <span className="font-sans" aria-hidden="true">🔒</span>
+              <span className="kv-caps tracking-[0.04em]">12 days ✓</span>
+            </span>
             <span className="text-sm text-kv-lavender/85">verified on your profile</span>
           </li>
         </ul>
