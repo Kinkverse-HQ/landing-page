@@ -39,6 +39,8 @@ const DOCS = [
     desc: "Résiliation, rétractation et remboursements pour Kinkverse+, les Stars et la Boutique." },
   { lang: "fr", slug: "locktober-2026-reglement", pair: "locktober-2026-rules", group: "kinkverse",
     desc: "Règlement de participation au défi Locktober 2026." },
+  { lang: "fr", slug: "regles-jeu-continu", pair: "ongoing-game-rules", group: "kinkverse",
+    desc: "Règles de participation au jeu continu de Kinkverse sur Telegram." },
   { lang: "fr", slug: "stars-et-treats", pair: "stars-and-treats-terms", group: "kinkverse",
     desc: "Conditions économiques et de fidélité des Stars et des Good Boy Treats." },
   { lang: "en", slug: "legal-notice", pair: "mentions-legales", group: "kinkverse",
@@ -53,6 +55,8 @@ const DOCS = [
     desc: "Cancellation, withdrawal and refunds for Kinkverse+, Stars and the Boutique." },
   { lang: "en", slug: "locktober-2026-rules", pair: "locktober-2026-reglement", group: "kinkverse",
     desc: "Participation rules for the Locktober 2026 challenge." },
+  { lang: "en", slug: "ongoing-game-rules", pair: "regles-jeu-continu", group: "kinkverse",
+    desc: "Participation rules for the ongoing Kinkverse game on Telegram." },
   { lang: "en", slug: "stars-and-treats-terms", pair: "stars-et-treats", group: "kinkverse",
     desc: "Economy and loyalty terms for Stars and Good Boy Treats." },
 ];
