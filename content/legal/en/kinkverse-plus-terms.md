@@ -96,6 +96,8 @@ We may suspend or terminate for legitimate reasons identified in the Terms of Us
 
 A subscription purchased as a gift remains a purchase and preserves the purchaser’s statutory rights; its specific terms must be disclosed before sale. No refund is due for free time granted by us, but a gratuitous period is not secretly converted into a paid renewal. Future complimentary access is discretionary; already granted fixed access is honoured subject to lawful restriction and its stated conditions.
 
+If you set up a card subscription during a complimentary Locktober period, we show the date of the first payment before you confirm. Paid access begins when the gift ends. You can cancel before the scheduled first payment through the cancellation options in section 7. We do not charge for the cancelled subscription and the gift continues until its stated end. Cancellation is separate from the withdrawal period in section 8, which starts when the subscription contract is concluded.
+
 ## 11. Guarantees and liability
 
 The service must match the agreed description for the full period of supply. You may request conformity without charge and, where the statutory conditions are satisfied, a price reduction or termination and refund. Mandatory guarantees are not displaced by “beta,” a free-trial label, an optional-perk label or third-party infrastructure.
