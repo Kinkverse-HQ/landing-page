@@ -1,6 +1,6 @@
 # Règles du jeu continu
 
-Version 1.0 — 1er janvier 2027. Cette version s’applique à compter de sa mise à disposition et de son acceptation lorsque celle-ci est requise.
+Version 1.0 — 31 décembre 2026. Cette version s’applique à compter de sa mise à disposition et de son acceptation lorsque celle-ci est requise.
 
 ## Participer
 
@@ -10,9 +10,9 @@ Le [règlement de Locktober 2026](locktober-2026-reglement.md) reste applicable 
 
 ## Checks et revues
 
-Vous recevez deux checks par jour, un dans chaque créneau choisi. Vous avez deux heures pour répondre à chacun. Envoyez une photo de votre cage, de vos vêtements et du lieu, sans montrer votre visage. Envoyez ensuite un selfie dans les mêmes vêtements, avec le geste montré par le bot. Sur le selfie, vous choisissez de montrer ou non votre visage. Si la première photo arrive à temps, vous avez dix minutes de plus pour envoyer le selfie si nécessaire.
+Vous recevez deux checks par jour, un dans chaque créneau choisi. Vous avez deux heures pour répondre à chacun. Envoyez une photo de votre cage, de vos vêtements et du lieu, sans montrer votre visage. Envoyez ensuite un selfie dans les mêmes vêtements, avec le geste montré par le bot. Sur le selfie, vous choisissez de montrer ou non votre visage. Envoyez le selfie dans les cinq minutes qui suivent la photo de la cage. Si vous dépassez ce délai, recommencez par la photo de la cage dans le délai initial de deux heures.
 
-Après votre check, vous examinez trois checks qui vous sont attribués. Deux votes identiques décident du résultat. Les reviewers voient une image réunissant les deux photos et, si elle est disponible, la cage précédente. Si le check est refusé, le bot vous donne la raison et vous permet de contester la décision.
+Après votre check, vous examinez trois checks qui vous sont attribués. Deux votes identiques décident du résultat. Les reviewers voient les photos séparément, y compris la photo de la cage précédente si elle est disponible. Si le check est refusé, le bot vous donne la raison et vous permet de contester la décision.
 
 ## Votre streak
 
@@ -30,7 +30,7 @@ Tout le monde reçoit 14 checks gratuits, même après en avoir utilisé auparav
 
 ## Photos et confidentialité
 
-Vous pouvez voir vos propres photos. Seuls les joueurs chargés de votre revue et les personnes autorisées qui en ont besoin pour la sécurité ou la modération peuvent les voir dans le jeu. Les reviewers doivent garder l’image privée.
+Vous pouvez voir vos propres photos. Les joueurs chargés de votre revue et les personnes autorisées qui en ont besoin pour la sécurité ou la modération peuvent les voir dans le jeu. Tant que vos photos sont conservées, un check déjà jugé peut aussi être montré à d’autres joueurs pour les entraîner ou évaluer leurs revues. Les reviewers doivent garder les photos privées.
 
 Les photos d’un check envoyé expirent dans le stockage du jeu 30 jours après l’envoi. Un recours ou un besoin lié à la sécurité ou au droit peut prolonger la conservation des éléments nécessaires. Pour Telegram et les copies hors du stockage du jeu, consultez la [politique de confidentialité](kinkverse-confidentialite.md).
 

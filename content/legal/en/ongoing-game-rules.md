@@ -1,6 +1,6 @@
 # Ongoing Game Rules
 
-Version 1.0 — January 1st, 2027. This version applies when made available and accepted where acceptance is required.
+Version 1.0 — December 31st, 2026. This version applies when made available and accepted where acceptance is required.
 
 ## Joining
 
@@ -10,9 +10,9 @@ The [Locktober 2026 rules](locktober-2026-rules.md) apply to the October 2026 ch
 
 ## Checks and reviews
 
-You get two checks a day, one in each time slot you choose. You have two hours to answer each. Send a photo of your cage, clothes and surroundings without showing your face. Then send a selfie in the same clothes with the gesture shown by the bot. Showing your face in the selfie is optional. If your first photo arrives in time, you have ten extra minutes to send the selfie when needed.
+You get two checks a day, one in each time slot you choose. You have two hours to answer each. Send a photo of your cage, clothes and surroundings without showing your face. Then send a selfie in the same clothes with the gesture shown by the bot. Showing your face in the selfie is optional. Send the selfie within five minutes of the cage photo. If you miss that deadline, start again with the cage photo within your original two-hour window.
 
-After you send your check, you review three assigned checks. Two matching votes decide a check. Reviewers see one image combining the two photos and, when available, the previous cage. If a check is rejected, the bot gives you the reason and lets you appeal.
+After you send your check, you review three assigned checks. Two matching votes decide a check. Reviewers see the photos separately, including the previous cage photo when available. If a check is rejected, the bot gives you the reason and lets you appeal.
 
 ## Your streak
 
@@ -30,7 +30,7 @@ Everyone gets 14 free checks, including people who used free checks before. The 
 
 ## Photos and privacy
 
-You can see your own evidence. Only the players assigned to review your check and authorized staff who need it for safety or moderation can see it in the game. Reviewers must keep the image private.
+You can see your own evidence. Only players assigned to review your check and authorized staff who need it for safety or moderation can see it in the game. While your photos are stored, a check that has already been judged may also be shown to other players for practice or to assess their reviews. Reviewers must keep the photos private.
 
 Photos for a submitted check expire in game storage 30 days after submission. A necessary appeal, safety or legal hold can extend that period for the evidence involved. For Telegram and copies outside the game’s storage, see the [Privacy Policy](kinkverse-privacy.md).
 
