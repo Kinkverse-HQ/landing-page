@@ -1,20 +1,12 @@
 import { useEffect, useState } from "react";
 import posthog from "posthog-js";
-import { CAGECHECKS_INTRO, GAME_RULES_URL, PRIVACY_URL, PUBLIC_STREAK_COUNT_URL, TELEGRAM_BOT_URL } from "../constants";
+import { CAGECHECKS_DAY, CAGECHECKS_FREEZE, CAGECHECKS_INTRO, GAME_RULES_URL, PRIVACY_URL, PUBLIC_STREAK_COUNT_URL, TELEGRAM_BOT_URL } from "../constants";
 import { Button } from "./Button";
 import { Fold } from "./Fold";
 
 /** Sizes the invisible card that holds the place of the count while it loads. */
 const PLACEHOLDER_COUNT = 112;
 const COUNT_TIMEOUT_MS = 4000;
-
-function Padlock() {
-  return (
-    <svg viewBox="0 0 16 18" fill="currentColor" className="block h-auto w-full">
-      <path d="M3 7V5a5 5 0 0 1 10 0v2h1.5v11h-13V7zm2.3 0h5.4V5a2.7 2.7 0 0 0-5.4 0z" />
-    </svg>
-  );
-}
 
 function trackStart() {
   if (import.meta.env.VITE_PUBLIC_POSTHOG_KEY) {
@@ -46,46 +38,49 @@ export function Locktober() {
       className="scroll-mt-44 border-y-[1.5px] border-kv-border bg-kv-bg-deep px-4 py-14 sm:px-6 sm:py-20 lg:px-8"
     >
       <div className="mx-auto max-w-6xl">
-        <div className="grid items-end gap-8 lg:grid-cols-[1fr_minmax(0,25rem)] lg:gap-14">
+        <div className="grid items-start gap-8 lg:grid-cols-[1fr_minmax(0,25rem)] lg:gap-14">
           <div className="self-start">
             <h2 id="locktober-heading" className="font-head kv-caps mb-5 text-5xl leading-[0.95] text-kv-lavender sm:text-7xl">
               stay locked<br />together<br />in 2027.
             </h2>
-            <p className="mb-6 text-pretty text-lg leading-relaxed text-kv-lavender/90 sm:text-xl">
+            <p className="mb-3 text-pretty text-lg leading-relaxed text-kv-lavender/90 sm:text-xl">
               {CAGECHECKS_INTRO}
+            </p>
+            <p className="mb-6 text-pretty text-lg leading-relaxed text-kv-lavender/90 sm:text-xl">
+              <strong className="text-kv-lavender">{CAGECHECKS_DAY}&nbsp;🔥.</strong>{" "}
+              {CAGECHECKS_FREEZE}&nbsp;🥶.
             </p>
             <div className="flex flex-wrap gap-3">
               <Button href={TELEGRAM_BOT_URL} onClick={trackStart}>start in Telegram</Button>
               <Button href={GAME_RULES_URL} variant="secondary" external={false}>read the rules</Button>
             </div>
 
-            <figure className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2">
-              <span className="verified-streak-example px-3 py-2 text-base">
-                <span className="font-sans" aria-hidden="true">🔒</span>
-                <span className="kv-caps tracking-[0.04em]">12 days ✓</span>
-              </span>
-              <figcaption className="text-sm text-kv-lavender/85">verified on your profile</figcaption>
-            </figure>
           </div>
-          <div>
-            <img src="/sticker-cage.png" alt="" width={150} height={178} loading="lazy" className="ml-auto mb-2 h-auto w-20 sm:w-24" />
-            {total !== null && (
-              <div className={`panel p-4 ${total === undefined ? "invisible" : ""}`} data-testid={total === undefined ? undefined : "public-streak-count"}>
-                <p className="flex items-center gap-3 text-kv-lavender">
-                  <strong className="font-head text-[58px] leading-none">{total ?? PLACEHOLDER_COUNT}</strong>
-                  <span className="leading-tight">locked<br />together</span>
-                </p>
-                <div aria-hidden="true" className="mt-3.5 grid grid-cols-[repeat(auto-fill,minmax(15px,1fr))] gap-x-1 gap-y-[5px] text-kv-lock">
-                  {Array.from({ length: total ?? PLACEHOLDER_COUNT }, (_, index) => <Padlock key={index} />)}
-                </div>
+          <div className="space-y-4">
+            <figure className="panel px-5 py-5 sm:px-7 sm:py-7">
+              <div className="flex items-center gap-3">
+                <span aria-hidden="true" className="flex size-11 shrink-0 items-center justify-center rounded-full bg-kv-bg-deep font-head text-xl text-kv-lavender ring-1 ring-kv-border">A</span>
+                <span className="font-head text-2xl text-kv-lavender">Alex</span>
               </div>
+              <div className="mt-4">
+                <span className="verified-streak-example verified-streak-example--large">
+                  <span className="font-sans" aria-hidden="true">🔒</span>
+                  <span className="kv-caps tracking-[0.04em]">12 days ✓</span>
+                </span>
+              </div>
+              <figcaption className="mt-2 text-sm text-kv-lavender/85">verified on your profile</figcaption>
+            </figure>
+            {total !== null && (
+              <p className={`text-sm text-kv-lavender/85 ${total === undefined ? "invisible" : ""}`} data-testid={total === undefined ? undefined : "public-streak-count"}>
+                <strong className="text-kv-lavender">{total ?? PLACEHOLDER_COUNT}</strong>{" "}locked together
+              </p>
             )}
           </div>
         </div>
 
         <div className="mt-8 border-t-[1.5px] border-kv-border sm:mt-10">
           <Fold title="who sees your photos">
-            <p>send a cage photo and a selfie. showing your face is optional. assigned reviewers see your photos separately, with your previous cage photo when available. authorized moderators can see the evidence when needed. remove the cage whenever you need to for health, safety or hygiene.</p>
+            <p>showing your face in the selfie is optional. assigned reviewers see your photos separately, with your previous cage photo when available. authorized moderators can see the evidence when needed. remove the cage whenever you need to for health, safety or hygiene.</p>
             <p>you can stop at any time using /stop in Telegram. see the <a href={PRIVACY_URL} className="focus-ring text-kv-purple-bright underline underline-offset-2">privacy policy</a>.</p>
           </Fold>
           <Fold title="what you need">
