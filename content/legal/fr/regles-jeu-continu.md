@@ -18,9 +18,13 @@ Après votre check, vous examinez trois checks qui vous sont attribués. Deux vo
 
 Votre streak débute le jour de votre premier check accepté. Il compte les jours calendaires, premier jour compris. Vous pouvez choisir de l’afficher sur votre profil Kinkverse. Le classement ne nomme que les personnes qui choisissent d’y figurer.
 
-Un check est raté si vous l’envoyez trop tard, si vous ne l’envoyez pas ou s’il est refusé. Un check en cours de revue compte une fois la décision rendue. Une alerte qui ne vous parvient pas ne compte pas. Un check accepté par jour prolonge votre streak. Si vous ratez les deux checks du même jour, un Freeze est utilisé automatiquement. Si vous n’avez pas de Freeze, votre streak prend fin. Si un seul check est prévu ce jour-là et que vous le ratez, vous conservez votre Freeze et votre streak.
+Un check est raté si vous l’envoyez trop tard, si vous ne l’envoyez pas ou s’il est refusé. Un check en cours de revue compte une fois la décision rendue. Si un problème technique empêche l’alerte de vous parvenir ou si sa livraison ne peut être confirmée, le créneau est excusé. Si vous bloquez le bot, le créneau compte comme raté même si vous ne recevez pas d’alerte.
 
-Vous recevez un Freeze au premier check accepté. Vous pouvez en avoir trois au maximum. Avec Kinkverse+, vous en recevez un après sept jours sans en utiliser. L’achat d’un Freeze coûte 600 Stars avec Kinkverse+.
+Un check accepté par jour prolonge votre streak. Un seul check raté dans la journée ne vous coûte ni Freeze ni streak. Si vous ratez les deux checks du même jour, un Freeze est utilisé automatiquement. Si vous n’avez pas de Freeze, votre streak prend fin.
+
+Un check compte à la date où son créneau commence dans votre fuseau horaire. Un créneau de 23 h à 3 h compte le jour où il commence, même si l’alerte, les photos ou le verdict arrivent après minuit.
+
+Vous recevez un Freeze au premier check accepté. Aucun Freeze n’est utilisé avant ce premier check accepté. Vous pouvez en avoir trois au maximum. Avec Kinkverse+, vous en recevez un après sept jours sans en utiliser. L’achat d’un Freeze coûte 600 Stars avec Kinkverse+.
 
 Quand le bot propose Repair, vous avez trois jours après la fin de votre streak pour retrouver sa date de début. Repair coûte 900 Stars et nécessite Kinkverse+. Répondez ensuite au prochain check pour poursuivre le streak rétabli. Vous pouvez aussi recommencer gratuitement.
 
