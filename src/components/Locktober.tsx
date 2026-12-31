@@ -10,6 +10,10 @@ const FACTS = [
   ["2", "misses in a row break your streak"],
 ] as const;
 
+/** Sizes the invisible card that holds the place of the count while it loads. */
+const PLACEHOLDER_COUNT = 112;
+const COUNT_TIMEOUT_MS = 4000;
+
 function Padlock() {
   return (
     <svg viewBox="0 0 16 18" fill="currentColor" className="block h-auto w-full">
@@ -25,17 +29,19 @@ function trackStart() {
 }
 
 export function Locktober() {
-  const [total, setTotal] = useState<number | null>(null);
+  // undefined while the count loads, null when there is none to show.
+  const [total, setTotal] = useState<number | null>();
 
   useEffect(() => {
     const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), COUNT_TIMEOUT_MS);
     void fetch(PUBLIC_STREAK_COUNT_URL, { signal: controller.signal, credentials: "omit" })
       .then(async (response) => {
-        if (response.status === 204 || !response.ok) return;
-        const count: unknown = await response.json();
-        if (typeof count === "number" && Number.isSafeInteger(count) && count >= 50) setTotal(count);
+        const count: unknown = response.ok && response.status !== 204 ? await response.json() : null;
+        setTotal(typeof count === "number" && Number.isSafeInteger(count) && count >= 50 ? count : null);
       })
-      .catch(() => undefined);
+      .catch(() => setTotal(null))
+      .finally(() => clearTimeout(timeout));
     return () => controller.abort();
   }, []);
 
@@ -62,13 +68,13 @@ export function Locktober() {
           <div>
             <img src="/sticker-cage.png" alt="" width={150} height={178} loading="lazy" className="ml-auto mb-2 h-auto w-20 sm:w-24" />
             {total !== null && (
-              <div className="panel p-4" data-testid="public-streak-count">
+              <div className={`panel p-4 ${total === undefined ? "invisible" : ""}`} data-testid={total === undefined ? undefined : "public-streak-count"}>
                 <p className="flex items-center gap-3 text-kv-lavender">
-                  <strong className="font-head text-[58px] leading-none">{total}</strong>
+                  <strong className="font-head text-[58px] leading-none">{total ?? PLACEHOLDER_COUNT}</strong>
                   <span className="leading-tight">locked<br />together</span>
                 </p>
                 <div aria-hidden="true" className="mt-3.5 grid grid-cols-[repeat(auto-fill,minmax(15px,1fr))] gap-x-1 gap-y-[5px] text-kv-lock">
-                  {Array.from({ length: total }, (_, index) => <Padlock key={index} />)}
+                  {Array.from({ length: total ?? PLACEHOLDER_COUNT }, (_, index) => <Padlock key={index} />)}
                 </div>
               </div>
             )}
