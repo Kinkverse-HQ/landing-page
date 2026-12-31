@@ -18,7 +18,7 @@ export function Header() {
         </a>
         <nav aria-label="Main" className="flex items-center gap-5 sm:gap-6">
           <a href="#locktober" className={navLink}>
-            Locktober
+            cagechecks
           </a>
           <a href={COMMUNITY_URL} target="_blank" rel="noopener noreferrer" className={navLink}>
             community
