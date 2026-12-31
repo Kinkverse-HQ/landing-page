@@ -1,6 +1,6 @@
 import { useState } from "react";
 import posthog from "posthog-js";
-import { TELEGRAM_BOT_URL } from "../constants";
+import { CAGECHECKS_INTRO, TELEGRAM_BOT_URL } from "../constants";
 
 const DISMISS_KEY = "new-year-2027-dismissed";
 
@@ -29,7 +29,7 @@ export function LocktoberBanner() {
     <div className="relative bg-kv-season-red text-white">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-1.5 px-10 py-2 text-center sm:px-12">
         <p className="text-sm font-semibold sm:text-base">
-          🔒 New Year's resolution: stay locked. Join us until January 15.
+          {CAGECHECKS_INTRO}
         </p>
         <a
           href={TELEGRAM_BOT_URL}

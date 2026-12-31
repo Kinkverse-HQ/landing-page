@@ -1,6 +1,6 @@
 # Règles du jeu continu
 
-Version 1.0 — 31 décembre 2026. Cette version s’applique à compter de sa mise à disposition et de son acceptation lorsque celle-ci est requise.
+Version 1.1 — 31 décembre 2026. Cette version s’applique à compter de sa mise à disposition et de son acceptation lorsque celle-ci est requise.
 
 ## Participer
 
@@ -18,7 +18,7 @@ Après votre check, vous examinez trois checks qui vous sont attribués. Deux vo
 
 Votre streak débute le jour de votre premier check accepté. Il compte les jours calendaires, premier jour compris. Vous pouvez choisir de l’afficher sur votre profil Kinkverse. Le classement ne nomme que les personnes qui choisissent d’y figurer.
 
-Un check est raté si vous l’envoyez trop tard, si vous ne l’envoyez pas ou s’il est refusé. Un check en cours de revue compte une fois la décision rendue. Une alerte qui ne vous parvient pas ne compte pas. Un seul raté ne coûte rien. Deux ratés de suite utilisent automatiquement un Freeze. Si vous n’avez pas de Freeze, votre streak prend fin.
+Un check est raté si vous l’envoyez trop tard, si vous ne l’envoyez pas ou s’il est refusé. Un check en cours de revue compte une fois la décision rendue. Une alerte qui ne vous parvient pas ne compte pas. Un check accepté par jour prolonge votre streak. Si vous ratez les deux checks du même jour, un Freeze est utilisé automatiquement. Si vous n’avez pas de Freeze, votre streak prend fin. Si un seul check est prévu ce jour-là et que vous le ratez, vous conservez votre Freeze et votre streak.
 
 Vous recevez un Freeze au premier check accepté. Vous pouvez en avoir trois au maximum. Avec Kinkverse+, vous en recevez un après sept jours sans en utiliser. L’achat d’un Freeze coûte 600 Stars avec Kinkverse+.
 

@@ -1,6 +1,6 @@
 # Ongoing Game Rules
 
-Version 1.0 — December 31st, 2026. This version applies when made available and accepted where acceptance is required.
+Version 1.1 — December 31st, 2026. This version applies when made available and accepted where acceptance is required.
 
 ## Joining
 
@@ -18,7 +18,7 @@ After you send your check, you review three assigned checks. Two matching votes 
 
 Your streak starts on the day of your first accepted check. It counts calendar days, including the first day. You can choose to show it on your Kinkverse profile. The leaderboard names only players who choose to appear there.
 
-A check counts as missed if you send it late, do not send it, or it is rejected. A check awaiting review counts once it has a verdict. An alert that fails to reach you does not count. A single miss costs nothing. Two misses in a row use one Freeze automatically. If you have no Freeze, your streak ends.
+A check counts as missed if you send it late, do not send it, or it is rejected. A check awaiting review counts once it has a verdict. An alert that fails to reach you does not count. One accepted check a day extends your streak. If you miss both checks of the same day, one Freeze is used automatically. If you have no Freeze, your streak ends. If only one check is scheduled that day and you miss it, you keep your Freeze and your streak.
 
 You get one Freeze with your first accepted check. You can hold up to three. With Kinkverse+, you get one after seven days without using one. A Freeze costs 600 Stars to buy with Kinkverse+.
 

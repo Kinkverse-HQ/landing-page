@@ -26,3 +26,5 @@ export const INSTAGRAM_URL = "https://www.instagram.com/kinkverse.app/";
 export const TELEGRAM_BOT_URL = "https://t.me/kinkverseappbot?start=locktober_kv";
 export const NEW_YEAR_CAMPAIGN_END = Date.parse("2027-01-16T00:00:00+01:00");
 export const PUBLIC_STREAK_COUNT_URL = `${APP_URL}/api/public/streak-count`;
+
+export const CAGECHECKS_INTRO = "get locked. two cage checks a day. answer one in time to extend your streak 🔥. on the days you can't check in, a Freeze saves it 🥶.";
