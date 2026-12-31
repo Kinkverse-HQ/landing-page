@@ -118,10 +118,3 @@ body {
   font: 400 10px/1.25 var(--font-mono);
   white-space: nowrap;
 }
-
-.verified-streak-example--large {
-  gap: 8px;
-  min-height: 46px;
-  padding-inline: 20px;
-  font-size: 15px;
-}
