@@ -127,3 +127,9 @@ body {
     font-size: 14px;
   }
 }
+
+.stats-preview-tag--inactive {
+  border-color: #660094;
+  border-image: none;
+  background: #190f28 padding-box;
+}

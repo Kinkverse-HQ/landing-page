@@ -32,7 +32,7 @@ export function Locktober() {
     void fetch(PUBLIC_STREAK_COUNT_URL, { signal: controller.signal, credentials: "omit" })
       .then(async (response) => {
         const count: unknown = response.ok && response.status !== 204 ? await response.json() : null;
-        setTotal(typeof count === "number" && Number.isSafeInteger(count) && count >= 50 ? count : null);
+        setTotal(typeof count === "number" && Number.isSafeInteger(count) && count > 0 ? count : null);
       })
       .catch(() => setTotal(null))
       .finally(() => clearTimeout(timeout));
@@ -70,8 +70,8 @@ export function Locktober() {
                 <span aria-hidden="true" className="h-px w-4 bg-[#f2d3fa] lg:w-6" />stats
               </h3>
               <div className="flex flex-wrap items-start gap-2 lg:gap-2.5">
-                <span className="verified-streak-example stats-preview-tag kv-caps opacity-80"><span className="font-sans" aria-hidden="true">📏</span> 178 cm</span>
-                <span className="verified-streak-example stats-preview-tag kv-caps opacity-80"><span className="font-sans" aria-hidden="true">⚖️</span> 76 kg</span>
+                <span className="verified-streak-example stats-preview-tag stats-preview-tag--inactive kv-caps" aria-label="Dick size: 19 cm"><span className="font-sans" aria-hidden="true">🍆</span> 19 cm</span>
+                <span className="verified-streak-example stats-preview-tag stats-preview-tag--inactive kv-caps" aria-label="Cage size: 6 cm"><span className="font-sans" aria-hidden="true">🔒</span> 6 cm</span>
                 <figure className="w-min space-y-1.5 lg:space-y-2">
                   <span className="verified-streak-example stats-preview-tag kv-caps" aria-describedby="streak-preview-caption"><span className="font-sans" aria-hidden="true">🔒</span> 12 days ✓</span>
                   <figcaption id="streak-preview-caption" className="text-xs leading-snug text-kv-lavender/85 lg:text-[13px]">your streak, verified on your Kinkverse profile</figcaption>
