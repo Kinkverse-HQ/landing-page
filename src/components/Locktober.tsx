@@ -39,7 +39,7 @@ export function Locktober() {
     >
       <div className="mx-auto max-w-6xl">
         <div className={`grid items-end gap-8 lg:gap-14 ${total === null ? "lg:grid-cols-[1fr_auto]" : "lg:grid-cols-[1fr_minmax(0,22rem)]"}`}>
-          <div>
+          <div className="self-start">
             <h2 id="locktober-heading" className="font-head kv-caps mb-5 text-5xl leading-[0.95] text-kv-lavender sm:text-7xl">
               stay locked<br />together<br />in 2027.
             </h2>
