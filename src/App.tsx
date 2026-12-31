@@ -28,6 +28,12 @@ const POINTS = [
 export default function App() {
   const [seasonOpen, setSeasonOpen] = useState(() => Date.now() < NEW_YEAR_CAMPAIGN_END);
 
+  // The browser looks for the hash before React renders the section, so a shared link needs this.
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id) document.getElementById(id)?.scrollIntoView();
+  }, []);
+
   useEffect(() => {
     if (!seasonOpen) return;
     let timer: number;

@@ -106,7 +106,7 @@ export function Locktober() {
             <p>your first accepted check starts your streak. a single miss costs nothing. two in a row use an available Freeze or end your streak. choose whether your streak shows on your Kinkverse profile.</p>
           </Fold>
           <Fold title="your photos stay private">
-            <p>assigned reviewers see one image combining your photos. authorized moderators can see the evidence when needed. showing your face is optional. remove the cage whenever you need to for health, safety or hygiene.</p>
+            <p>assigned reviewers see your photos separately, with your previous cage photo when available. authorized moderators can see the evidence when needed. showing your face is optional. remove the cage whenever you need to for health, safety or hygiene.</p>
             <p>you can stop at any time using /stop in Telegram. see the <a href={PRIVACY_URL} className="focus-ring text-kv-purple-bright underline underline-offset-2">privacy policy</a>.</p>
           </Fold>
           <Fold title="what you need">
