@@ -41,6 +41,17 @@ export function Footer() {
                 </a>
               </li>
             ))}
+            {import.meta.env.VITE_PUBLIC_POSTHOG_KEY && (
+              <li>
+                <button
+                  type="button"
+                  data-consent-settings
+                  className="focus-ring cursor-pointer text-kv-muted underline-offset-2 hover:text-kv-lavender hover:underline"
+                >
+                  analytics choice
+                </button>
+              </li>
+            )}
           </ul>
         </nav>
       </div>

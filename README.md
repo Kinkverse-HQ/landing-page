@@ -36,6 +36,8 @@ npm run preview   # optional — preview production build
 | Locktober section (folded rules, lock-in date) | `src/components/Locktober.tsx`, `src/constants.ts` → `LOCK_IN_BY` |
 | Community links (community.kinkverse.org, Bluesky) | `src/constants.ts` → `COMMUNITY_LINKS`, `BLUESKY_URL` |
 | Legal documents (Markdown, FR/EN) | `content/legal/{fr,en}/*.md`, rendered to static HTML by `scripts/build-legal.mjs` (runs in `npm run build`; `npm run legal` re-renders into an existing `dist/`); styles in `scripts/legal.css` |
+| Analytics | `src/consent.ts`. PostHog starts only after the visitor selects **Accept**. Do not call `posthog.init` anywhere else, and do not add a PostHog snippet to a page |
+| Fonts | `public/fonts/`, self-hosted. Do not link to a font service |
 | Legal / contact links | `src/constants.ts` (`PRIVACY_URL`, `TERMS_URL`, `CONTACT_EMAIL`) |
 | SEO / OG tags | `index.html` |
 | OG image (TODO) | `index.html` — add `og:image` when asset exists |

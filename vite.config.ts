@@ -6,4 +6,14 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
   base: "/",
   plugins: [react(), tailwindcss()],
+  build: {
+    rollupOptions: {
+      // The legal pages load the consent question from a fixed address.
+      input: { main: "index.html", consent: "src/consent.ts" },
+      output: {
+        entryFileNames: (chunk) =>
+          chunk.name === "consent" ? "consent.js" : "assets/[name]-[hash].js",
+      },
+    },
+  },
 });

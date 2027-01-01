@@ -9,7 +9,8 @@ export function HeroProfile() {
       href={`${APP_URL}/@${PROFILE_HANDLE}`}
       target="_blank"
       rel="noopener noreferrer"
-      className="focus-ring block w-full max-w-md"
+      // Keeps the member's handle out of analytics events and recordings.
+      className="ph-no-capture focus-ring block w-full max-w-md"
     >
       <figure className="panel overflow-hidden">
         <img
