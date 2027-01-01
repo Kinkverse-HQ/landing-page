@@ -1,6 +1,6 @@
 # Kinkverse — Politique de confidentialité
 
-Version 1.3 — 29 décembre 2026. Cette version s’applique à compter de sa mise à disposition et de son acceptation lorsque celle-ci est requise. Elle ne réduit pas rétroactivement les droits résultant d’un contrat antérieur.
+Version 1.4 — janvier 2027. Cette version s’applique à compter de sa mise à disposition et de son acceptation lorsque celle-ci est requise. Elle ne réduit pas rétroactivement les droits résultant d’un contrat antérieur.
 
 ## 1. Responsable du traitement et périmètre
 
@@ -28,6 +28,7 @@ Nous protégeons les données dans nos systèmes, mais **le service reste exploi
 | Profil | Nom choisi, pseudonyme, avatar, biographie, liens, apparence, stickers, âge facultatif, ville et autres champs saisis. |
 | Informations sensibles | Kinks, préférences sexuelles, orientation, rôles, limites, réponses au questionnaire, scores, suggestions inférées, allégations ou relations sensibles. Le genre est traité avec précaution selon le contexte, sans être automatiquement une donnée de l’article 9 dans tous les cas. |
 | Relations et partage | Smashes, relations acceptées, blocages, audiences, consentements, publications et événements d’Auto-Smash autorisés. |
+| Événements de la communauté | Votre venue à un événement, et qui peut y voir votre nom. |
 | Localisation | Ville ou emplacement choisi ; une localisation technique issue de l’IP peut aider à la recherche de ville ou à la sécurité. Choisir une ville ne publie pas automatiquement une position précise. Aucun suivi continu n’est exigé. |
 | Locktober | Identifiant Telegram lié, éligibilité, date d’entrée, paramètres, validations quotidiennes, preuves, reviewers désignés, avis, progression, freezes, missions, classement facultatif, badges et modération. |
 | Stars et Treats | Origine des achats, mouvements, cadeaux, allocations, conversions, récompenses, corrections, utilisations et identifiants de liaison. L’historique permet d’expliquer les soldes et d’éviter une double utilisation, sans conserver indéfiniment les preuves intimes. |
@@ -43,6 +44,7 @@ Les données viennent de vous, des services que vous liez, des personnes interag
 |---|---|
 | Compte et fonctions demandées | Article 6(1)(b), contrat, pour les données objectivement nécessaires. |
 | Description intime facultative, interprétation du questionnaire, stockage et partage choisi | Article 6(1)(a) et consentement explicite de l’article 9(2)(a), précisant traitement et audience. |
+| Affichage de votre nom à un événement de la communauté | Article 6(1)(a) et consentement explicite de l’article 9(2)(a) : votre nom n’apparaît qu’après que vous avez dit venir et choisi qui le voit. |
 | Programme choisi, revue sensible des preuves et données sensibles nécessaires au jeu | Article 6(1)(b) pour le programme demandé ; consentement explicite de l’article 9(2)(a) pour les traitements sensibles définis. Publication du classement ou du badge : choix distinct. |
 | Recommandations, rapprochements ou assistance IA facultatifs sur données sensibles | Articles 6(1)(a) et, selon les données, 9(2)(a), pour la finalité annoncée. |
 | Paiements, commandes, soldes et exécution | Article 6(1)(b) ; article 6(1)(c) pour les preuves comptables, fiscales ou réglementaires obligatoires. Le contexte sensible est minimisé et une exception de l’article 9 doit également être applicable. |
@@ -64,6 +66,8 @@ Avant publication d’un champ sensible ou utilisation d’une preuve de jeu, l�
 ## 6. Destinataires et accès
 
 **Audience choisie.** Une page publique peut être vue par toute personne ayant accès au site. Les permissions, et non le seul QR ou l’intérêt d’un autre membre, déterminent les accès restreints. Auto-Smash peut créer une relation ordinaire autorisée par le propriétaire avec un lecteur connecté. Les statistiques de lectures anonymes ne sont pas un historique nominatif remis au propriétaire.
+
+**Événements de la communauté.** Lorsque vous dites venir à un événement, vous choisissez qui voit votre nom : les personnes que vous avez smashées, ou seulement vos mutuals, qui vous ont smashé aussi. Les inconnus ne le voient jamais, ni une personne que vous avez bloquée ou qui vous a bloqué. La page n’indique pas combien de personnes viennent. Vous pouvez changer votre choix ou retirer votre nom à tout moment. Votre nom indique aux personnes choisies où vous serez à ces dates.
 
 **Reviewers.** Une preuve soumise à revue est communiquée aux pairs désignés et aux intervenants de sécurité autorisés, pas automatiquement au public ou à tous les joueurs. L’attribution d’une revue ne crée pas un accès permanent au reste du profil. Les reviewers ne doivent pas copier, rediffuser ou réutiliser les preuves. Cette interdiction ne rend pas une copie techniquement impossible sur un appareil indépendant.
 
@@ -87,7 +91,7 @@ Lorsqu’un transfert exige un mécanisme juridique, nous utilisons le mécanism
 
 Les technologies strictement nécessaires peuvent maintenir la session, sécuriser le service et enregistrer vos choix. La mesure d’audience et les enregistrements de visite commencent dès que vous ouvrez l’application ou notre site, et aucun réglage ne permet aujourd’hui de les arrêter. PostHog garde pour cela un identifiant dans votre navigateur. Le fonctionnement de base n’exige pas une analyse publicitaire.
 
-**Mesure d’audience.** PostHog compte pour nous les visites et les actions : la page, l’action, le type d’appareil et de navigateur, et un lieu approximatif déduit de votre connexion. PostHog ne conserve pas votre adresse IP. Lorsque vous êtes connecté, ces événements sont liés à l’identifiant de votre compte. Ils sont conçus pour ne contenir ni note privée, ni biographie, ni réponse à l’assistant de profil, ni email. Certains événements en disent plus : le tag que vous proposez, ou choisissez dans une autre catégorie ; le lien que vous ouvrez sur un profil ; l’adresse que vous payez lorsque vous louez un domaine ; et le site d’où vous venez, qui peut être le domaine d’un membre. Le bot Locktober dans Telegram envoie aussi ses événements à PostHog.
+**Mesure d’audience.** PostHog compte pour nous les visites et les actions : la page, l’action, le type d’appareil et de navigateur, et un lieu approximatif déduit de votre connexion. PostHog ne conserve pas votre adresse IP. Lorsque vous êtes connecté, ces événements sont liés à l’identifiant de votre compte. Ils sont conçus pour ne contenir ni note privée, ni biographie, ni réponse à l’assistant de profil, ni email. Certains événements en disent plus : le tag que vous proposez, ou choisissez dans une autre catégorie ; le lien que vous ouvrez sur un profil ; l’adresse que vous payez lorsque vous louez un domaine ; et le site d’où vous venez, qui peut être le domaine d’un membre. Le bot Locktober dans Telegram envoie aussi ses événements à PostHog. L’événement de la communauté que vous ouvrez ou auquel vous venez n’est pas transmis, et les enregistrements ignorent ces pages.
 
 **Enregistrements de visite.** PostHog et Sentry enregistrent une partie des visites, pour trouver la cause d’une erreur et améliorer l’application. Un enregistrement rejoue les pages ouvertes, vos appuis et votre défilement. Les mots sont masqués : ceux de la page, ceux que vous écrivez, les descriptions destinées aux lecteurs d’écran et les noms des membres dans les adresses des pages et des liens. La plupart des images restent : un enregistrement peut donc encore montrer de qui vous avez ouvert le profil. Lorsque vous êtes connecté, il est lié à l’identifiant de votre compte. PostHog enregistre environ six visites sur dix parmi celles qui durent au moins cinq secondes. Sentry enregistre une plus petite partie des visites, surtout pour comprendre les erreurs, y compris des écrans de notre administration, et masque aussi les images. Seules les quelques personnes qui exploitent le service peuvent regarder un enregistrement. Pour vous opposer à la mesure ou aux enregistrements, écrivez à hello@kinkverse.org.
 
@@ -120,6 +124,7 @@ Les modifications du profil sont prises en compte lors des reconstructions suiva
 | Compte et profil | Pendant le maintien du compte ; examen après 24 mois d’inactivité d’un compte gratuit avec avertissements, sans supprimer silencieusement abonnement actif, solde payé ou droits ouverts. |
 | Données opérationnelles après suppression | Retrait sans retard injustifié ; suppression des copies opérationnelles sous 30 jours, sauf exception documentée. |
 | Sauvegardes | Sauvegardes tournantes de 30 jours ; réapplication des suppressions lors d’une restauration. |
+| Votre nom à un événement de la communauté | Jusqu’à ce que vous le retiriez, ou jusqu’à la fin de l’événement ; il quitte alors la page aussitôt et est supprimé sous un jour environ. |
 | Preuves de défi | Au maximum 30 jours après la fin de la revue ou du recours nécessaire, sauf conservation de litige dûment justifiée. |
 | Détail de progression et de revue | 90 jours après la fin de saison ; ensuite seulement les éléments minimaux nécessaires aux badges, récompenses ou litiges. |
 | Badges et accomplissements | Tant qu’ils sont conservés dans le compte, sans conservation permanente des médias de preuve. |
@@ -157,6 +162,10 @@ Vous pouvez saisir directement la **CNIL**, 3 place de Fontenoy, TSA 80715, 7533
 Nous mettons en œuvre des mesures techniques et organisationnelles adaptées : limitation des accès, contrôle des permissions, minimisation, traçabilité des accès sensibles et gestion des incidents. Aucun système n’est infaillible. Une violation est notifiée à l’autorité et aux personnes concernées lorsque les conditions légales l’exigent.
 
 Une évolution importante de cette politique est annoncée avant application. Une nouvelle finalité sensible ou un élargissement d’audience qui nécessite un consentement ne peut être autorisé par la seule publication d’un nouveau texte. Les objectifs futurs de Smash ne sont pas présentés comme des protections techniques déjà disponibles.
+
+## Changements de la version 1.4
+
+Vous pouvez dire que vous venez à un événement de la communauté et choisir qui voit votre nom. Les sections 3, 4, 6, 8 et 9 le décrivent. Rien ne change pour vous si vous ne l’utilisez pas.
 
 ## Changements de la version 1.3
 

@@ -1,6 +1,6 @@
 # Kinkverse — Privacy Policy
 
-Version 1.3 — December 29th, 2026. This version applies when made available and accepted where acceptance is required; it does not retrospectively reduce rights under an earlier contract.
+Version 1.4 — January 2027. This version applies when made available and accepted where acceptance is required; it does not retrospectively reduce rights under an earlier contract.
 
 ## 1. Who is responsible
 
@@ -28,6 +28,7 @@ We protect data in the systems we operate, but **this is a centrally operated se
 | Profile and self-description | Chosen name, pseudonym, avatar, bio, links, appearance, stickers, optional age information, city and other fields you enter. |
 | Sensitive self-description | Kinks, sexual preferences, orientation, roles, boundaries, answers to the wizard, scores, inferred suggestions and sensitive claims or relationship information. Gender information is treated sensitively in context; it is not automatically Article 9 data in every case. |
 | Relationships and disclosure | Smashes, accepted relationships, blocks, chosen audiences, consents, publication choices and permitted auto-connection events. |
+| Community events | That you are going to an event, and who may see your name there. |
 | Location | A city or location you select; technical IP-derived location may assist a location search or security. Precise location is not made public merely because you select a city. We do not require continuous location tracking. |
 | Locktober | Linked Telegram identifier, eligibility, entry date, chosen challenge settings, check-ins, submitted evidence, assigned reviewers, reviews, progress, freezes, missions, opt-in ranking, badges and moderation records. |
 | Stars and Treats | Purchases and their origin, balance movements, gifts, allocations, conversions, rewards, reversals, redemption and account-linking identifiers. We retain enough transaction history to explain balances and prevent double use, not a copy of every intimate submission forever. |
@@ -43,6 +44,7 @@ We receive data from you, your chosen linked services, the people interacting wi
 |---|---|
 | Account access and functions you request | Article 6(1)(b), performance of the contract, for data objectively necessary to provide them. |
 | Optional intimate self-description, wizard interpretation, storage and audience disclosure | Article 6(1)(a) and explicit consent under Article 9(2)(a). The choice identifies the processing and the audience. |
+| Showing your name at a community event | Article 6(1)(a) and explicit consent under Article 9(2)(a): your name appears only after you say that you are going and choose who sees it. |
 | A chosen game, sensitive evidence review and necessary sensitive game records | Article 6(1)(b) for the requested programme and explicit Article 9(2)(a) consent for the specified sensitive processing. Publication of ranking or badges is a separate choice. |
 | Optional sensitive-data recommendations, matching or AI assistance | Article 6(1)(a) and, where applicable, Article 9(2)(a), for the disclosed optional purpose. |
 | Payments, orders, balances and servicing a transaction | Article 6(1)(b); Article 6(1)(c) for required accounting, tax and regulatory evidence. Sensitive context is minimized and any Article 9 exception must separately apply. |
@@ -64,6 +66,8 @@ Before publishing a sensitive field or using game evidence, the interface explai
 ## 6. Who can see information
 
 **Your chosen audience.** Public profiles can be seen by anyone with access to the page. Restricted content is provided according to applicable permissions, not merely because someone scanned a code or expressed interest. Auto-Smash can create an owner-authorized ordinary relationship with an authenticated scanner, as described in the Terms. Anonymous scan statistics are not a named history of visitors supplied to the profile owner.
+
+**Community events.** When you say that you are going to an event, you choose who sees your name: the people you smashed, or only your mutuals, who smashed you too. Strangers never see it, nor does anyone you blocked or who blocked you. The page does not say how many people are going. You can change your choice or remove your name at any time. Your name tells the people you chose where you will be on those dates.
 
 **Game reviewers.** Evidence submitted for peer review is shared with assigned reviewers and authorized safety staff, not automatically with the public or every player. Assignment does not create permanent access to other restricted profile information. Reviewers must not copy, redistribute or use evidence for another purpose. Those rules reduce misuse but cannot make copying technically impossible on an independent device.
 
@@ -87,7 +91,7 @@ For transfers requiring a safeguard, we use the applicable lawful mechanism, suc
 
 Necessary storage supports authentication, security, shopping or service functions you request and remembering your choices. Audience measurement and session recordings start when you open the app or our website, and there is no setting to turn them off today. PostHog keeps an identifier in your browser for them. We do not require advertising consent to use the service.
 
-**Audience measurement.** PostHog counts visits and actions for us: the page, the action, the type of device and browser, and an approximate place taken from your connection. PostHog does not keep your IP address. When you are signed in, these events are linked to your account identifier. They are designed to contain no private note, bio, Wizard answer or email. Some events say more: which tag you suggest, or choose from another category; which link you open on a profile; the address you pay for when you rent a domain; and the site you came from, which can be a member's own domain. The Locktober bot in Telegram also sends its events to PostHog.
+**Audience measurement.** PostHog counts visits and actions for us: the page, the action, the type of device and browser, and an approximate place taken from your connection. PostHog does not keep your IP address. When you are signed in, these events are linked to your account identifier. They are designed to contain no private note, bio, Wizard answer or email. Some events say more: which tag you suggest, or choose from another category; which link you open on a profile; the address you pay for when you rent a domain; and the site you came from, which can be a member's own domain. The Locktober bot in Telegram also sends its events to PostHog. Which community event you open or go to is not sent, and recordings skip those pages.
 
 **Session recordings.** PostHog and Sentry record part of the visits, so that we can find the cause of an error and improve the app. A recording replays the pages you opened, your taps and your scrolling. The words are hidden: those on the page, those you type, the descriptions made for screen readers, and the names of members in the addresses of pages and links. Most pictures remain, so a recording can still show whose profile you opened. When you are signed in, it is linked to your account identifier. PostHog records about six in ten of the visits that last at least five seconds. Sentry records a smaller part of the visits, mainly to understand errors, including screens of our own administration, and hides the pictures too. Only the few people who run the service can watch a recording. To object to the measurement or the recordings, write to hello@kinkverse.org.
 
@@ -120,6 +124,7 @@ Profile changes are reflected in subsequent rebuilds. Requests to stop covered l
 | Account and chosen profile | While actively used. Free inactive accounts are reviewed after 24 months, with advance notice before deletion. Active paid rights and unresolved purchased balances are not silently destroyed as inactivity. |
 | Deleted operational content | Withdrawn from normal serving without undue delay; operational erasure completed within 30 days unless a documented legal exception applies. |
 | Rolling backups | 30 days. Data pending expiry is isolated from ordinary use; restoration must reapply deletions. |
+| Your name at a community event | Until you remove it, or until the event ends; it then leaves the page at once and is deleted within about a day. |
 | Game evidence media | No longer than 30 days after its review and any timely appeal are resolved; a specific safety/legal hold may preserve only necessary evidence. |
 | Detailed game, review and mission events | Up to 90 days after the season ends; thereafter only necessary badge, balance, dispute or aggregate records. |
 | Badge record | While retained in your account or required to verify a badge you choose to maintain; raw proof is not retained for the badge’s entire life. |
@@ -157,6 +162,10 @@ You can complain directly to **CNIL**, 3 place de Fontenoy, TSA 80715, 75334 Par
 We use measures appropriate to the sensitivity and risks, including access restrictions, protected transmission, authorization checks, data minimization and operational oversight. No online service can guarantee perfect security. Where legally required after a breach, we notify the supervisory authority and affected people; we do not delay a required warning merely because the full investigation is unfinished.
 
 Material policy changes are brought to your attention. A policy update cannot itself authorize a new incompatible purpose, new sensitive-data use or wider audience. We obtain a new consent where required and preserve evidence of the choices actually made.
+
+## Changes in version 1.4
+
+You can say that you are going to a community event and choose who sees your name. Sections 3, 4, 6, 8 and 9 describe it. Nothing changes for you unless you use it.
 
 ## Changes in version 1.3
 
